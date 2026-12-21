@@ -174,13 +174,13 @@ export default function Home() {
                 <path d="M75 70l-9-5v10zm0 0 9-5v10z" fill="#e48aa0" /><circle cx="75" cy="70" r="3" fill="#c79d5b" />
                 <rect x="14" y="120" width="122" height="6" rx="3" fill="#c79d5b" />
               </svg>
-              <p>Welcome to your little corner of wishes, Princess Anushiya. ♡</p>
+              <p>Welcome to your little corner of wishes, Princess Anushiya ♡</p>
               <p style={{ color: "var(--soft)" }}>Thirty looks beautiful on you already! Your birthday is approaching, and every princess deserves a little magic. So tell us, what has your heart been dreaming about?</p>
               <div className="date">17 JANUARY 2027</div>
               <div className="cd" aria-label="Countdown to 17 January 2027">
                 {parts.map(([l, v]) => <div key={l}><b>{v}</b><span>{l}</span></div>)}
               </div>
-              <button className="btn" onClick={enter}>Enter My Wishbook ♡</button>
+              <button className="btn" onClick={enter}>♡ Enter My Wishbook ♡</button>
             </div>
           </div>
         )}
@@ -195,7 +195,7 @@ export default function Home() {
 
             {tab === "wishes" && (
               <div className="page">
-                <h2 className="script gold">Things My Heart Desires ♡</h2>
+                <h2 className="script gold">Things My Heart Desires</h2>
                 <p className="sub">A little collection of things I&apos;m currently dreaming about.</p>
                 <button className="btn" onClick={openAdd}>+ Add a Little Wish 🎀</button>
                 {storageErr && <p className="err">Your browser isn&apos;t saving wishes (private mode?). They may be lost when you close this page.</p>}
@@ -224,7 +224,7 @@ export default function Home() {
 
             {tab === "collection" && (
               <div className="page">
-                <h2 className="script gold">Her Little Collection ✨</h2>
+                <h2 className="script gold">Her Little Collection</h2>
                 <div className="stats">
                   <div><b>{wishes.length}</b><span>Wishes added</span></div>
                   <div><b>{wishes.length}</b><span>Still on her list</span></div>

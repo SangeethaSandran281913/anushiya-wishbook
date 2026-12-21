@@ -1,9 +1,9 @@
 import type { Metadata, Viewport } from "next";
-import { Cormorant_Garamond, Great_Vibes } from "next/font/google";
+import { Cormorant_Garamond, Great_Vibes,Dancing_Script } from "next/font/google";
 import "./globals.css";
 
 const serif = Cormorant_Garamond({ subsets: ["latin"], weight: ["500", "600"], style: ["normal", "italic"], variable: "--font-serif" });
-const script = Great_Vibes({ subsets: ["latin"], weight: "400", variable: "--font-script" });
+const script = Dancing_Script({ subsets: ["latin"], weight: "700", variable: "--font-script" });
 
 export const metadata: Metadata = {
   title: "Anushiya's Little Wishbook ♡",
